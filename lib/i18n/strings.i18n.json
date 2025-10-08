@@ -1,0 +1,60 @@
+{
+  "login": {
+    "title": "Approval Dokumen HK Circle",
+    "subtitle": "Silahkan Login untuk melanjutkan",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Masuk",
+    "footer": "2025 - 2026 Divisi Supply Chain Management",
+    "description": {
+      "line1": "HK Circle is a digital platform in supply chain",
+      "line2": "management business processes of",
+      "line3": "PT. Hutama Karya (Persero)"
+    },
+    "recaptcha": "I'm not a robot"
+  },
+  "dashboard": {
+    "title": {
+      "home": "HK Circle",
+      "project": "Proyek",
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice",
+      "notification": "Notifikasi"
+    },
+    "userRole": "Kepala Divisi Keuangan",
+    "navigation": {
+      "beranda": "Beranda",
+      "project": "Proyek",
+
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice",
+      "notification": "Notifikasi"
+    },
+    "sections": {
+      "invoice": "INVOICE",
+      "statusDocument": "STATUS DOKUMEN",
+      "approvalRole": "APPROVAL BERDASARKAN ROLE"
+    },
+    "invoiceStats": {
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice"
+    },
+    "documentStatus": {
+      "total": "Total",
+      "verified": "Terverifikasi",
+      "inProcess": "Dalam Proses"
+    },
+    "roles": {
+      "financeDirector": "Direksi Keuangan",
+      "mainDirector": "Direktur Utama"
+    }
+  },
+  "common": {
+    "appName": "HK Circle",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "retry": "Coba Lagi",
+    "ok": "OK",
+    "cancel": "Batal"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "login": {
+    "title": "HK Circle Document Approval",
+    "subtitle": "Please login to continue",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Login",
+    "footer": "2025 - 2026 Supply Chain Management Division",
+    "description": {
+      "line1": "HK Circle is a digital platform in supply chain",
+      "line2": "management business processes of",
+      "line3": "PT. Hutama Karya (Persero)"
+    },
+    "recaptcha": "I'm not a robot"
+  },
+  "dashboard": {
+    "title": {
+      "home": "HK Circle",
+      "project": "Project",
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice",
+      "notification": "Notifications"
+    },
+    "userRole": "Head of Finance Division",
+    "navigation": {
+      "beranda": "Home",
+      "project": "Project",
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice",
+      "notification": "Notifications"
+    },
+    "sections": {
+      "invoice": "INVOICE",
+      "statusDocument": "DOCUMENT STATUS",
+      "approvalRole": "APPROVAL BY ROLE"
+    },
+    "invoiceStats": {
+      "parkInvoice": "Park Invoice",
+      "postInvoice": "Post Invoice"
+    },
+    "documentStatus": {
+      "total": "Total",
+      "verified": "Verified",
+      "inProcess": "In Process"
+    },
+    "roles": {
+      "financeDirector": "Finance Director",
+      "mainDirector": "Main Director"
+    }
+  },
+  "common": {
+    "appName": "HK Circle",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "ok": "OK",
+    "cancel": "Cancel"
+  }
+}

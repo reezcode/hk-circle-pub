@@ -1,0 +1,15 @@
+base_locale: id
+fallback_strategy: base_locale
+input_directory: lib/i18n
+input_file_pattern: .i18n.json
+output_directory: lib/gen
+output_file_name: strings.dart
+output_format: single_file
+namespaces: true
+translate_var_names: false
+flat_map: false
+timestamp: true
+maps:
+  - login
+  - dashboard
+  - common
